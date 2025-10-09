@@ -1,1 +1,0 @@
-# infogosc11.github.io
